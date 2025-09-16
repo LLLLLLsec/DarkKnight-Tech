@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dark Knight Tech — Fort Myers • IT, Cyber & OSINT</title>
+  <meta name="description" content="Dark Knight Tech — Local IT support, cybersecurity, OSINT and gaming setups in Fort Myers. On-site & remote." />
+
+  <style>
+    /* Dark Knight Tech — single-file CSS. Designed for free hosting. */
+    :root{
+      --bg:#0b0d10; --panel:#0f1316; --accent:#8ab4ff; --muted:#9aa4ad; --gold:#c9a84b; --glass:rgba(255,255,255,0.04);
+      --max-width:1100px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; background:linear-gradient(180deg,#050607 0%, #0b0d10 60%); color:#e6eef8; -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale; line-height:1.45;
+      padding:24px; display:flex; justify-content:center; font-size:16px;
+    }
+    .wrap{width:100%; max-width:var(--max-width)}
+    header{display:flex; align-items:center; justify-content:space-between; gap:18px}
+    .brand{display:flex; align-items:center; gap:12px}
+    .crest{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--panel),#121418); display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,0.6)}
+    .crest svg{width:36px;height:36px;fill:var(--gold)}
+    h1{font-family: 'Cinzel', serif; font-weight:700; letter-spacing:1px; margin:0; font-size:20px}
+    .tag{color:var(--muted); font-size:13px}
+
+    nav{display:flex; gap:12px; align-items:center}
+    .btn{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px 12px;border-radius:8px;color:var(--accent);text-decoration:none;font-weight:600}
+
+    main{margin-top:26px; display:grid; grid-template-columns: 1fr 360px; gap:24px}
+    @media (max-width:1000px){ main{grid-template-columns:1fr} }
+
+    /* Left column card */
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent); border-radius:14px; padding:20px; box-shadow:0 8px 30px rgba(2,6,23,0.6); border:1px solid rgba(255,255,255,0.03)}
+    .section-title{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+    .pill{background:var(--glass);padding:6px 10px;border-radius:999px;font-weight:700;color:var(--gold);font-size:12px}
+    h2{margin:6px 0 0;font-size:18px}
+    p.lead{color:var(--muted); margin-top:8px}
+
+    /* pricing list */
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .service{padding:10px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent); border:1px solid rgba(255,255,255,0.02)}
+    .service h3{margin:0;font-size:15px}
+    .price{color:var(--gold);font-weight:700;margin-top:6px}
+    .muted{color:var(--muted);font-size:13px}
+
+    /* Right column */
+    .contact{position:sticky;top:24px}
+    .contact .card{padding:18px}
+    label{display:block;font-size:13px;color:var(--muted);margin-top:10px}
+    input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+    .cta{background:linear-gradient(90deg,var(--accent),#6fb1ff); color:#021227; border:none;padding:10px 14px;border-radius:10px;font-weight:700;cursor:pointer;margin-top:12px;width:100%}
+
+    /* ad blurbs */
+    .ads{display:grid;gap:10px}
+    .ad{padding:12px;border-radius:10px;background:linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border:1px solid rgba(255,255,255,0.02)}
+    .ad h4{margin:0 0 6px}
+
+    footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+
+    /* small utilities */
+    .small{font-size:13px;color:var(--muted)}
+    .badge{display:inline-block;padding:6px 8px;border-radius:6px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.02);font-weight:700}
+
+    /* subtle decorative divider */
+    .divider{height:1px;background:linear-gradient(90deg, transparent, rgba(255,255,255,0.03), transparent); margin:12px 0}
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="crest" aria-hidden="true">
+          <!-- stylized raven/shield -->
+          <svg viewBox="0 0 24 24" aria-hidden><path d="M12 2l3 6 6 .5-4.5 3 1.5 6L12 15 5 17.5 6.5 11 2 8.5 8 8z"/></svg>
+        </div>
+        <div>
+          <h1>DARK KNIGHT TECH</h1>
+          <div class="tag">Local IT • Cybersecurity • OSINT — Fort Myers</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services" class="btn">Services</a>
+        <a href="#ads" class="btn">Local Offers</a>
+        <a href="#contact" class="btn">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <div class="card">
+          <div class="section-title"><span class="pill">We hunt the shadows</span><h2 id="services">Services & Pricing</h2></div>
+          <p class="lead">Clear, local tech & cybersecurity services. Pricing shown is local freelance ranges — parts not included unless stated.</p>
+
+          <div class="divider"></div>
+
+          <div class="two-col">
+            <div class="service">
+              <h3>Level‑1 Support</h3>
+              <div class="price">Fort Myers: $45–$85 / hr</div>
+              <div class="muted">US range: $30–$120 / hr</div>
+              <div class="small">Password resets, email, basic troubleshooting, remote sessions.</div>
+            </div>
+
+            <div class="service">
+              <h3>PC Tune / Malware Removal</h3>
+              <div class="price">Fort Myers: $60–$150 (flat)</div>
+              <div class="muted">US range: $50–$200</div>
+              <div class="small">Virus removal, performance tune, cleanup.</div>
+            </div>
+
+            <div class="service">
+              <h3>Custom PC Builds</h3>
+              <div class="price">Fort Myers: $150–$400 (labor)</div>
+              <div class="muted">US range: $100–$600</div>
+              <div class="small">Gaming & workstation builds, cable management, OS setup.</div>
+            </div>
+
+            <div class="service">
+              <h3>Home Wi‑Fi Optimization</h3>
+              <div class="price">Fort Myers: $90–$350</div>
+              <div class="muted">US range: $75–$600</div>
+              <div class="small">Dead‑zone fixes, mesh setup, coverage mapping.</div>
+            </div>
+
+            <div class="service">
+              <h3>Digital Footprint Audit (OSINT)</h3>
+              <div class="price">Fort Myers: $90–$450</div>
+              <div class="muted">US range: $50–$1,000</div>
+              <div class="small">What the public internet reveals about you + removal advice. Lawful use only.</div>
+            </div>
+
+            <div class="service">
+              <h3>Small Biz CyberCheck</h3>
+              <div class="price">Fort Myers: $250–$900</div>
+              <div class="muted">US range: $150–$3,000</div>
+              <div class="small">60–90 minute assessment and 1‑page exec summary.</div>
+            </div>
+
+          </div>
+
+          <div class="divider"></div>
+
+          <h3>Productized Packs</h3>
+          <div class="two-col" style="margin-top:8px">
+            <div class="service"><h3>Home Office Launch</h3><div class="price">$120–$350</div><div class="small">PC setup, webcam, mic, Wi‑Fi tune (one visit).</div></div>
+            <div class="service"><h3>Gamer Starter Pack</h3><div class="price">$200–$600</div><div class="small">Build labor + streaming setup + coaching.</div></div>
+          </div>
+
+          <div class="divider"></div>
+
+          <h3>Essentials & Legal</h3>
+          <p class="small">No illegal hacking, doxxing, or covert surveillance. Intrusive tests (pentests, phishing) require written authorization. OSINT uses only public sources.</p>
+
+          <div class="divider"></div>
+
+          <h3 id="ads">Local Offers</h3>
+          <div class="ads">
+            <div class="ad"><h4>Wi‑Fi Tune</h4><div class="small">Dead zones? Mesh setup & optimization. Flat $90–$150. Same‑week on‑site visits available.</div></div>
+            <div class="ad"><h4>Gamer Build</h4><div class="small">Custom builds, cable neat, streaming setup. Labor $150–$350. Weekend slots limited.</div></div>
+            <div class="ad"><h4>Digital Footprint Snapshot</h4><div class="small">Privacy-first OSINT check. $90–$350 report + removal advice.</div></div>
+            <div class="ad"><h4>CyberCheck for SMBs</h4><div class="small">60–90 minute audit + executive summary. Starting $250.</div></div>
+            <div class="ad"><h4>PC Tune & Virus Removal</h4><div class="small">Fast same-day local service. $60–$150 flat.</div></div>
+          </div>
+
+        </div>
+
+        <footer class="small">Pricing shown as local freelance ranges — parts & hardware not included. Replace contact info before publishing.</footer>
+      </section>
+
+      <aside class="contact">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center"><div><div class="badge">Fort Myers • Local</div><div class="small" style="margin-top:6px">On‑site & Remote</div></div><div style="text-align:right"><div class="small">Updated: Sept 2025</div></div></div>
+
+          <div class="divider"></div>
+
+          <h3>Contact / Book</h3>
+          <p class="small">Use the form or email/call. For urgent visits, call or text.</p>
+
+          <!-- Simple Form using Formspree (free tier). Replace FORM_ID with your Formspree form id or use mailto fallback. -->
+          <form id="contactForm" action="https://formspree.io/f/your-form-id" method="POST">
+            <label for="name">Name</label>
+            <input id="name" name="name" placeholder="Your name" required />
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@domain.com" required />
+            <label for="service">Service of interest</label>
+            <select id="service" name="service">
+              <option>Level‑1 Support</option>
+              <option>PC Repair / Build</option>
+              <option>Wi‑Fi / Networking</option>
+              <option>OSINT / Privacy Audit</option>
+              <option>CyberCheck for SMB</option>
+            </select>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Brief message"></textarea>
+            <button type="submit" class="cta">Send Request</button>
+          </form>
+
+          <div class="divider"></div>
+          <div class="small">Or email: <strong>yourname@darkknight.tech</strong><br/>Call/Text: <strong>(555) 555‑5555</strong></div>
+
+          <div class="divider"></div>
+          <div class="small">Want a downloadable PDF menu? <a href="#" id="downloadPdf">Click to generate</a> (client-side).</div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    // Minimal JS: form success handling + PDF generation (print-friendly) + optional GPT hook instructions
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      // Formspree will handle; show quick feedback
+      setTimeout(()=>{alert('Thanks — your message was sent. We will reply soon.');}, 300);
+    });
+
+    document.getElementById('downloadPdf').addEventListener('click', function(e){
+      e.preventDefault();
+      // Use print-to-PDF as the portable option. Provide a print-friendly window.
+      window.print();
+    });
+
+    /* Optional: GPT integration notes (do not place API keys in client JS).
+       To add a GPT-powered assistant, create a serverless function (Netlify/Vercel) that
+       stores your OpenAI API key securely and proxies requests. Then call that endpoint
+       from the client. Example serverless pseudocode (Node):
+
+       // serverless/openai.js
+       export async function handler(req) {
+         const { prompt } = JSON.parse(req.body);
+         const resp = await fetch('https://api.openai.com/v1/chat/completions', {
+           method:'POST', headers: { 'Authorization': `Bearer ${process.env.OPENAI_API_KEY}`, 'Content-Type':'application/json' },
+           body: JSON.stringify({ model: 'gpt-4o-mini', messages:[{role:'user',content:prompt}] })
+         });
+         const data = await resp.json();
+         return { statusCode:200, body: JSON.stringify(data) };
+       }
+
+       Then from this page call that serverless endpoint. Keep keys server-side.
+    */
+
+    // small UX: keyboard focus on first input when page loads
+    window.addEventListener('load', ()=>{const el=document.getElementById('name'); if(el) el.focus();});
+  </script>
+</body>
+</html>
